@@ -1,0 +1,6 @@
+{
+  "name": "IPAS AI 應用規劃師題庫練習系統",
+  "description": "融合 LLM 智慧分析的 IPAS AI 應用規劃師備考系統，提供歷屆題庫、針對性解題思路、重點筆記、錯題分析與自動化進度追蹤。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
